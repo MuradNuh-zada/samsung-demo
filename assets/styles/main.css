@@ -1,5 +1,5 @@
-@import url(/assets/styles/reset.css);
-@import url(/assets/styles/component.css);
+@import url(./component.css);
+@import url(./reset.css);
 
 header {
     position: sticky;
@@ -421,9 +421,6 @@ nav>ul,
     object-fit: cover;
 }
 
-
-
-
 #banner {
     background: url(/assets/images/banner-bg.jpg);
     background-repeat: no-repeat;
@@ -533,7 +530,7 @@ nav>ul,
     bottom: 0;
     width: 100%;
     height: 1px;
-    background: #000;
+    background-color: #000;
 }
 
 .banner-btns a:nth-child(1)::after {
@@ -543,7 +540,7 @@ nav>ul,
     bottom: 0;
     width: 100%;
     height: 1px;
-    background: #000;
+    background-color: #000;
     transform: scaleX(0);
     transform-origin: left;
     transition: all .6s ease;
@@ -553,14 +550,45 @@ nav>ul,
     -o-transition: all .6s ease;
 }
 
-.banner-btns a:nth-child(1):hover::after {
+.banner-btns a:nth-child(1):hover::after,
+.bespoke-banner-info a:nth-child(1):hover::after {
     transform: scaleX(1);
+}
+
+.banner-2-info .banner-btns a,
+.bespoke-banner-info a {
+    color: #fff;
+}
+
+.banner-2-info .banner-btns a:nth-child(1)::before,
+.bespoke-banner-info a:nth-child(1)::before {
+    background: #fff;
+}
+
+.banner-btns a:nth-child(1):hover::before,
+.bespoke-banner-info a:nth-child(1):hover::before {
+    display: none;
 }
 
 .banner-btns a:nth-child(1):hover::before {
     display: none;
 }
 
+.banner-2-info .banner-btns a:nth-child(2),
+.bespoke-banner-info a:nth-child(2) {
+    border: 1px solid #fff;
+}
+
+.banner-2-info .banner-btns a:nth-child(2):hover,
+.bespoke-banner-info a:nth-child(2):hover {
+    color: #000;
+    background-color: #fff;
+}
+
+.bespoke-banner-info a:nth-child(1)::after,
+.banner-2-info a:nth-child(1)::after {
+    background: #fff;
+}
 
 #banner-2 {
     padding-block: 32px;
@@ -585,44 +613,6 @@ nav>ul,
     padding-block: 36px;
 }
 
-.banner-2-info .banner-btns a,
-.bespoke-banner-info a {
-    color: #fff;
-}
-
-.banner-2-info .banner-btns a:nth-child(2),
-.bespoke-banner-info a:nth-child(2) {
-    border: 1px solid #fff;
-}
-
-.banner-2-info .banner-btns a:nth-child(2):hover,
-.bespoke-banner-info a:nth-child(2):hover {
-    color: #000;
-    background-color: #fff;
-}
-
-.banner-2-info .banner-btns a:nth-child(1)::before,
-.bespoke-banner-info a:nth-child(1)::before {
-    background: #fff;
-}
-
-.banner-btns a:nth-child(1)::after {
-    background-color: #000;
-}
-
-.bespoke-banner-info a:nth-child(1)::after {
-    background: #fff;
-}
-
-.banner-btns a:nth-child(1):hover::after,
-.bespoke-banner-info a:nth-child(1):hover::after {
-    transform: scaleX(1);
-}
-
-.banner-btns a:nth-child(1):hover::before,
-.bespoke-banner-info a:nth-child(1):hover::before {
-    display: none;
-}
 
 #products {
     padding-block: 25px;
